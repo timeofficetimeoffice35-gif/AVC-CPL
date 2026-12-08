@@ -92,8 +92,7 @@
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;"),
     _0x2ceabb = (_0x3b3eae) => {
-      const _0x52ac05 = _0x34b9b8,
-        _0x4b75a6 = (_0x31f063, _0x1bfc7b, _0x4e6d5e) => {
+      const _0x4b75a6 = (_0x31f063, _0x1bfc7b, _0x4e6d5e) => {
           let _0x180787 = _0x4e6d5e
             ? { bg: "#e9f6ef", bd: "#b7dfc6", fg: "#1f7a46" }
             : { bg: "#fdecec", bd: "#f0bcbc", fg: "#a61e1e" };
